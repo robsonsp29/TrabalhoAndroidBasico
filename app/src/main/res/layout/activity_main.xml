@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    tools:layout_editor_absoluteX="0dp"
+    tools:layout_editor_absoluteY="54dp">
+
+
+    <Button
+        android:id="@+id/bt21"
+        android:onClick="bt21OnCLick"
+        android:layout_width="73dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="20dp"
+        android:text="+1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvJogador2" />
+
+    <Button
+        android:id="@+id/bt26"
+        android:onClick="bt26OnCLick"
+        android:layout_width="73dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="20dp"
+        android:text="+6"
+        app:layout_constraintStart_toEndOf="@+id/bt23"
+        app:layout_constraintTop_toBottomOf="@+id/tvPonto2" />
+
+    <Button
+        android:id="@+id/bt29"
+        android:onClick="bt29OnCLick"
+        android:layout_width="73dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="20dp"
+        android:text="+9"
+        app:layout_constraintStart_toEndOf="@+id/bt26"
+        app:layout_constraintTop_toBottomOf="@+id/tvPonto2" />
+
+    <Button
+        android:id="@+id/bt212"
+        android:onClick="bt212OnCLick"
+        android:layout_width="78dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="20dp"
+        android:text="+12"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/bt29"
+        app:layout_constraintTop_toBottomOf="@+id/tvPonto2" />
+
+    <Button
+        android:id="@+id/bt23"
+        android:onClick="bt23OnCLick"
+        android:layout_width="73dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="20dp"
+        android:text="+3"
+        app:layout_constraintStart_toEndOf="@+id/bt21"
+        app:layout_constraintTop_toBottomOf="@+id/tvJogador2" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="56dp"
+        android:padding="10dp"
+        android:text="Marcador de Jogo de Truco"
+        android:textAlignment="center"
+        android:textColor="#ff0000"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvJogador1"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="56dp"
+        android:hint="Jogador 1"
+        android:padding="10dp"
+        android:textColor="#ff0000"
+        android:textSize="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+    <TextView
+        android:id="@+id/tvPonto1"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="56dp"
+        android:hint="Pontos"
+        android:padding="10dp"
+        android:textColor="#ff0000"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.062"
+        app:layout_constraintStart_toEndOf="@+id/tvJogador1"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+    <TextView
+        android:id="@+id/tvJogador2"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="44dp"
+        android:hint="Jogador 2"
+        android:padding="10dp"
+        android:textColor="#ff0000"
+        android:textSize="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/bt13" />
+
+    <TextView
+        android:id="@+id/tvPonto2"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="44dp"
+        android:hint="Pontos"
+        android:padding="10dp"
+        android:textColor="#ff0000"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.062"
+        app:layout_constraintStart_toEndOf="@+id/tvJogador2"
+        app:layout_constraintTop_toBottomOf="@+id/bt13" />
+
+    <Button
+        android:id="@+id/bt11"
+        android:onClick="bt11OnCLick"
+        android:layout_width="73dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="20dp"
+        android:text="+1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvJogador1" />
+
+    <Button
+        android:id="@+id/bt16"
+        android:onClick="bt16OnCLick"
+        android:layout_width="73dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="20dp"
+        android:text="+6"
+        app:layout_constraintStart_toEndOf="@+id/bt13"
+        app:layout_constraintTop_toBottomOf="@+id/tvJogador1" />
+
+    <Button
+        android:id="@+id/bt19"
+        android:onClick="bt19OnCLick"
+        android:layout_width="73dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="20dp"
+        android:text="+9"
+        app:layout_constraintStart_toEndOf="@+id/bt16"
+        app:layout_constraintTop_toBottomOf="@+id/tvPonto1" />
+
+    <Button
+        android:id="@+id/bt112"
+        android:onClick="bt112OnCLick"
+        android:layout_width="78dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="20dp"
+        android:text="+12"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/bt19"
+        app:layout_constraintTop_toBottomOf="@+id/tvPonto1" />
+
+    <Button
+        android:id="@+id/bt13"
+        android:onClick="bt113nCLick"
+        android:layout_width="73dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="20dp"
+        android:text="+3"
+        app:layout_constraintStart_toEndOf="@+id/bt11"
+        app:layout_constraintTop_toBottomOf="@+id/tvJogador1" />
+
+    <Button
+        android:id="@+id/btInformarJogador"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="btInformarJogadorOnCLick"
+        android:padding="10dp"
+        android:text="Informar Jogadores"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/bt26" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
